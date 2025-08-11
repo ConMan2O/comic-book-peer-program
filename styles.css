@@ -1,0 +1,186 @@
+
+
+
+/* TODO: Make this responsive! */
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face,serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+
+p {
+    margin: 30px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Responsive styles for phones */
+@media (max-width: 480px) {
+  body {
+    padding: 0px;
+    margin: 0px;
+  }
+  h1 {
+    font-size: 1.6em;
+    padding: 6px 2px;
+    text-align: center;
+    background-color: #f5d7bc;
+  }
+  img {
+    width: 100%;
+  }
+
+  #sheet > div img:not(:first-child) {
+    display: none;
+  }
+  
+  #sheet > div img:first-child {
+    display: block;
+    width: 100%; /* make first image full width on mobile */
+  }
+  
+  p {
+    margin: 9px 0;
+    font-size: 0.85em;
+    line-height: 1.4em;
+  }
+  footer {
+    font-size: 0.95em;
+    padding: 8px 0;
+  }
+
+  
+}
+
+@media (min-width: 481px) {
+  img {
+    width: 30%;           
+    margin: 0 1% 16px 1%;
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+  }
+
+  #goldenpulp {
+  display: block;
+  width: 80%;
+  max-width: 600px;
+  margin: 24px auto 16px auto;
+ }
+
+  h1 {
+    font-size: 2.2em;
+    padding: 12px 0;
+    background-color: #ffffff;
+    text-align: center;
+  }
+  p {
+    margin: 30px 30px 30px 50px;
+    font-size: 1.2em;
+    line-height: 1.5em;
+  }
+  footer {
+    font-size: 1em;
+    padding: 12px 0;
+  }
+
+  header img {
+  width: 75%;
+  margin: 0 1% 16px 1%;
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+
+   header {
+  text-align: center;
+}
+}
+
+@media (min-width: 960px) {
+  header {
+    text-align: center;
+  }
+
+  header img {
+    width: 40%;
+    margin: 0 1% 16px 1%;
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+  }
+
+  img {
+    width: 30%;
+    margin: 0 1% 16px 1%;
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+  }
+
+  /* New: background color applied to #sheet and all its children */
+  #sheet {
+    background-color: #ed5f5f;
+    padding: 20px; /* optional, add some spacing inside */
+    color: white;
+    text-align: left;
+  }
+  
+  #sheet * {
+    background-color: transparent; /* keep child backgrounds transparent if needed */
+  }
+
+  h1 {
+    font-size: 2.2em;
+    color: white;
+    padding: 12px 0;
+  }
+
+  p {
+    margin: 30px 30px 30px 50px;
+    font-size: 1.2em;
+    line-height: 1.5em;
+  }
+
+  footer {
+    font-size: 1em;
+    padding: 12px 0;
+  }
+
+  article > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+}
+
+@media print {
+  header {
+    text-align: left;
+  }
+  header img {
+  width: 25%;
+  margin: 0 1% 16px 1%;
+  display: inline-block;
+  vertical-align: left;
+  box-sizing: border-box;
+}
+}
